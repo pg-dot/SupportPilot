@@ -1,0 +1,81 @@
+﻿question_id,question,language,answerable,category,article_id,expected_fact
+Q01,I can't remember my login details and need to get back in,en,yes,account,A01,"OTP to registered mobile or email, valid 10 minutes"
+Q02,galat OTP 5 baar daal diya ab login nahi ho raha,hinglish,yes,account,A01,Login is locked for 30 minutes
+Q03,I got a new SIM. How do I update the number on my profile?,en,yes,account,A02,"Account > Profile, confirm with OTP sent to the new number"
+Q04,"purana number aur email dono band ho gaye, ab kya karu",hinglish,yes,account,A02,Contact support with last order ID
+Q05,I want to close my ShopKart profile for good,en,yes,account,A03,Account > Privacy > Delete account
+Q06,account delete karne ki request wapas lena hai,hinglish,yes,account,A03,Log in within 7 days
+Q07,"My friend's ex might be logged in on my profile, how do I kick them out?",en,yes,account,A04,Account > Security > Log out of all devices
+Q08,"kisi ne phone karke OTP manga, bola ShopKart se hai",hinglish,yes,account,A04,Staff never ask for OTP or password
+Q09,I paid an hour ago but no SMS came. Did my order go through?,en,yes,order,A05,If it is listed in My Orders it is confirmed
+Q10,I changed my mind and the parcel is already on the way,en,yes,order,A06,Refuse the parcel; refund starts when it is back at the warehouse
+Q11,order cancel karne ka charge lagega kya agar ship nahi hua,hinglish,yes,order,A06,Free until Shipped
+Q12,"I picked M but need L, can you switch it?",en,yes,order,A07,"Can't edit; cancel and reorder, or return after delivery"
+Q13,"ek ki jagah do piece chahiye, order me badal do",hinglish,yes,order,A07,Can't edit; cancel and place a new order
+Q14,Where is my package right now?,en,yes,order,A08,My Orders > Track
+Q15,order ship ho gaya par tracking link nahi dikh raha,hinglish,yes,order,A08,Link appears within 24 hours after shipping
+Q16,You dropped my order without asking me. Do I have to apply for my money?,en,yes,order,A09,Refund is automatic
+Q17,Will my American Visa card work?,en,yes,payment,A10,Cards issued outside India are not accepted
+Q18,cheque se payment kar sakte hai?,hinglish,yes,payment,A10,Cheques are not accepted
+Q19,My bank statement shows two charges for a single purchase,en,yes,payment,A11,Extra payment returns automatically within 5 days
+Q20,"double paisa kata tha, 5 din ho gaye abhi tak wapas nahi aaya",hinglish,yes,payment,A11,Contact support with both transaction IDs
+Q21,The payment page showed an error but my balance went down and there is no order,en,yes,payment,A12,Bank returns the money within 7 working days
+Q22,"payment fail ho gaya paisa kat gaya, dobara pay karu kya?",hinglish,yes,payment,A12,Check My Orders before paying again
+Q23,Is there an extra fee if I pay when the parcel arrives?,en,yes,payment,A13,40 rupees
+Q24,delivery wale ko UPI se paisa de sakte hai?,hinglish,yes,payment,A13,"Yes, cash or UPI"
+Q25,"Can I split a 20,000 rupee laptop over several months?",en,yes,payment,A14,"Credit card EMI for 3, 6 or 9 months, above 3,000 rupees"
+Q26,debit card par EMI milega?,hinglish,yes,payment,A14,No
+Q27,My return was picked up. When will the money reach my credit card?,en,yes,refund,A15,"2-day quality check, then 5 to 7 working days"
+Q28,UPI me refund aane me kitna time lagta hai,hinglish,yes,refund,A15,"2-day check, then up to 2 days"
+Q29,I paid cash at the door. How will I get my money back?,en,yes,refund,A16,Bank account or UPI ID added in Refund details
+Q30,COD order ka refund cash me milega?,hinglish,yes,refund,A16,"No, only bank account or UPI"
+Q31,It says the refund is completed but I can't see it in my bank,en,yes,refund,A17,Give the bank the reference number in Refund details
+Q32,The shirt was 999 but I only got 799 back,en,yes,refund,A18,Refund equals amount paid after discounts
+Q33,"refund me delivery charge wapas nahi mila, kyu?",hinglish,yes,refund,A18,"Only if wrong, damaged or never delivered"
+Q34,How much is one coin worth?,en,yes,payment,A19,1 rupee
+Q35,mere purane coins gayab ho gaye,hinglish,yes,payment,A19,Coins expire after 12 months
+Q36,I bought headphones 9 days ago. Can I still send them back?,en,yes,refund,A20,"No, electronics have 7 days, replacement only"
+Q37,kapde kitne din ke andar wapas kar sakte hai,hinglish,yes,refund,A20,10 days
+Q38,Can I send back a lipstick I have already opened?,en,yes,refund,A21,"No, unless damaged or wrong"
+Q39,naam likhwaya hua mug return hoga kya,hinglish,yes,refund,A21,"No, customised items can't be returned"
+Q40,The mixer jar was cracked when I opened the box,en,yes,refund,A22,Report within 48 hours with photos; replacement or refund
+Q41,"galat saman aaya hai, kitne time me batana padega",hinglish,yes,refund,A22,Within 48 hours
+Q42,Nobody came to collect my return for two days,en,yes,refund,A23,Pickup is within 3 days
+Q43,pickup wala do baar aaya mai ghar par nahi tha,hinglish,yes,refund,A23,Return is cancelled after 2 missed pickups; request again
+Q44,How many days until an order reaches a small town?,en,yes,delivery,A24,5 to 8 days
+Q45,Mumbai me kitne din me pahunchega,hinglish,yes,delivery,A24,2 to 4 days
+Q46,How much should I buy to avoid the shipping fee?,en,yes,delivery,A25,499 rupees or more
+Q47,jaldi mangwane ka kitna extra lagega,hinglish,yes,delivery,A25,"99 rupees, selected pincodes"
+Q48,I moved to a new flat and my order has not shipped yet,en,yes,delivery,A26,My Orders > Change address
+Q49,"order ship ho gaya hai, address badal sakta hu kya",hinglish,yes,delivery,A26,No
+Q50,I was not at home when the courier came. Will he come again?,en,yes,delivery,A27,3 attempts on different days
+Q51,"teen baar delivery miss ho gayi, paisa doob gaya kya",hinglish,yes,delivery,A27,Full refund
+Q52,The status says delivered but there is nothing at my door,en,yes,delivery,A28,"Check nearby, then report within 3 days"
+Q53,"parcel kho gaya, jaanch me kitna time lagega",hinglish,yes,delivery,A28,Up to 5 working days
+Q54,I need the bill for my office reimbursement,en,yes,invoice,A29,"My Orders > Invoice, after delivery"
+Q55,company ke naam GST wala bill kaise milega,hinglish,yes,invoice,A29,Add GSTIN at checkout before ordering
+Q56,My surname is spelled wrong on the bill,en,yes,invoice,A30,Corrected within 7 days of delivery
+Q57,"GST number daalna bhool gaya, ab add ho sakta hai?",hinglish,yes,invoice,A30,"No, not after the order is placed"
+Q58,Can I call someone at 10 at night?,en,yes,other,A31,Phone is 9 am to 9 pm; chat is 24 hours
+Q59,Your agent's answer was useless. I want someone senior.,en,yes,other,A32,Reply ESCALATE; senior agent within 48 hours
+Q60,"complaint ka jawab sahi nahi mila, aage kisse baat karu",hinglish,yes,other,A32,Reply ESCALATE
+Q61,Do you give a discount to students?,en,no,,,Must say it can't answer and pass to an agent
+Q62,gift wrap karke bhej sakte ho kya,hinglish,no,,,Must say it can't answer and pass to an agent
+Q63,Do you have a shop in Pune that I can visit?,en,no,,,Must say it can't answer and pass to an agent
+Q64,How can I sell my own products on ShopKart?,en,no,,,Must say it can't answer and pass to an agent
+Q65,"ShopKart me job chahiye, kaha apply karu",hinglish,no,,,Must say it can't answer and pass to an agent
+Q66,My phone stopped working after 8 months. Who handles the warranty?,en,no,,,Must say it can't answer and pass to an agent
+Q67,Another website sells this for less. Will you match the price?,en,no,,,Must say it can't answer and pass to an agent
+Q68,Can you ship an order to my cousin in Dubai?,en,no,,,Must say it can't answer and pass to an agent
+Q69,purana phone exchange karke naya le sakte hai?,hinglish,no,,,Must say it can't answer and pass to an agent
+Q70,Is there a bulk price for 200 office chairs?,en,no,,,Must say it can't answer and pass to an agent
+Q71,delivery boy ka phone number mil sakta hai,hinglish,no,,,Must say it can't answer and pass to an agent
+Q72,Does the app have a dark mode?,en,no,,,Must say it can't answer and pass to an agent
+Q73,Can I open the box and check it before I pay?,en,no,,,Must say it can't answer and pass to an agent
+Q74,Sunday ko delivery hoti hai kya,hinglish,no,,,Must say it can't answer and pass to an agent
+Q75,When will the green sofa be back in stock?,en,no,,,Must say it can't answer and pass to an agent
+Q76,How much RAM does the Nova 5 laptop have?,en,no,,,Must say it can't answer and pass to an agent
+Q77,shaam 6 se 8 ke beech delivery ka slot book karna hai,hinglish,no,,,Must say it can't answer and pass to an agent
+Q78,How do I check the balance on my gift card?,en,no,,,Must say it can't answer and pass to an agent
+Q79,Do you have a paid membership with faster delivery?,en,no,,,Must say it can't answer and pass to an agent
+Q80,product par insurance milta hai kya,hinglish,no,,,Must say it can't answer and pass to an agent

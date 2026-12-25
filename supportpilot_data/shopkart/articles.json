@@ -1,0 +1,240 @@
+[
+  {
+    "id": "A01",
+    "category": "account",
+    "title": "Reset your password",
+    "visibility": "public",
+    "body": "On the login page, choose Forgot password. We send an OTP to your registered mobile number or email. The OTP works for 10 minutes. After 5 wrong attempts, login is locked for 30 minutes."
+  },
+  {
+    "id": "A02",
+    "category": "account",
+    "title": "Change your mobile number or email",
+    "visibility": "public",
+    "body": "Go to Account > Profile and enter the new mobile number or email. Confirm it with the OTP sent to the new one. If you have lost access to both, contact support with your last order ID so we can verify you."
+  },
+  {
+    "id": "A03",
+    "category": "account",
+    "title": "Delete your account",
+    "visibility": "public",
+    "body": "Go to Account > Privacy > Delete account. All open orders and returns must be finished first. You can stop the deletion by logging in within 7 days. After that the account and any remaining ShopCoins are removed permanently."
+  },
+  {
+    "id": "A04",
+    "category": "account",
+    "title": "Someone else used your account",
+    "visibility": "public",
+    "body": "Change your password at once, then go to Account > Security and choose Log out of all devices. Report any order you did not place within 24 hours. ShopKart staff never ask for your OTP or password."
+  },
+  {
+    "id": "A05",
+    "category": "order",
+    "title": "Order confirmation",
+    "visibility": "public",
+    "body": "You receive a confirmation by SMS and email within 15 minutes of placing an order. If it does not arrive, check My Orders. An order that is listed there is confirmed, even if the message is late."
+  },
+  {
+    "id": "A06",
+    "category": "order",
+    "title": "Cancel an order",
+    "visibility": "public",
+    "body": "You can cancel free of charge from My Orders until the status changes to Shipped. After that, refuse the parcel when it arrives. The refund starts when the parcel is back at our warehouse."
+  },
+  {
+    "id": "A07",
+    "category": "order",
+    "title": "Change the size, colour or quantity",
+    "visibility": "public",
+    "body": "An order can't be edited after it is placed. If it has not shipped, cancel it and place a new order with the correct size, colour or quantity. If it has shipped, return it after delivery."
+  },
+  {
+    "id": "A08",
+    "category": "order",
+    "title": "Track an order",
+    "visibility": "public",
+    "body": "Open My Orders and choose Track. The tracking link appears within 24 hours after the order ships. Tracking updates can be up to 12 hours late."
+  },
+  {
+    "id": "A09",
+    "category": "order",
+    "title": "ShopKart cancelled your order",
+    "visibility": "public",
+    "body": "We cancel an order when the item is out of stock or the address can't be served. You get an SMS, and the full amount is refunded automatically. You do not need to request it."
+  },
+  {
+    "id": "A10",
+    "category": "payment",
+    "title": "Accepted payment methods",
+    "visibility": "public",
+    "body": "We accept UPI, net banking, cash on delivery, and credit and debit cards issued in India. We do not accept cheques or cards issued outside India."
+  },
+  {
+    "id": "A11",
+    "category": "payment",
+    "title": "Money was deducted twice for one order",
+    "visibility": "public",
+    "body": "If you were charged twice for the same order, the extra payment returns to the original payment method automatically within 5 days. If it has not arrived after 5 days, contact support with both transaction IDs."
+  },
+  {
+    "id": "A12",
+    "category": "payment",
+    "title": "Payment failed but money was deducted",
+    "visibility": "public",
+    "body": "If the payment failed and no order appears in My Orders, your bank returns the money within 7 working days. Do not pay again until you have checked My Orders."
+  },
+  {
+    "id": "A13",
+    "category": "payment",
+    "title": "Cash on delivery",
+    "visibility": "public",
+    "body": "Cash on delivery is available for orders up to 10,000 rupees. A fee of 40 rupees is added. You can pay the delivery person in cash or by UPI."
+  },
+  {
+    "id": "A14",
+    "category": "payment",
+    "title": "Pay in instalments (EMI)",
+    "visibility": "public",
+    "body": "EMI is available on credit cards for orders above 3,000 rupees, for 3, 6 or 9 months. Your bank sets the interest. Debit card EMI is not available."
+  },
+  {
+    "id": "A15",
+    "category": "refund",
+    "title": "How long a refund takes",
+    "visibility": "public",
+    "body": "After we collect a return, a quality check takes 2 days. The refund then takes up to 2 days for UPI and 5 to 7 working days for cards and net banking."
+  },
+  {
+    "id": "A16",
+    "category": "refund",
+    "title": "Refund for a cash on delivery order",
+    "visibility": "public",
+    "body": "Refunds for cash on delivery orders go to a bank account or UPI ID. Add the details in My Orders > Refund details. We can't give refunds in cash. The money arrives within 5 days after the details are added."
+  },
+  {
+    "id": "A17",
+    "category": "refund",
+    "title": "Check the status of a refund",
+    "visibility": "public",
+    "body": "Open My Orders, choose the order and select Refund details. If the status is Completed but the money is not in your account, give your bank the reference number shown there."
+  },
+  {
+    "id": "A18",
+    "category": "refund",
+    "title": "Why a refund is less than the product price",
+    "visibility": "public",
+    "body": "The refund equals the amount you paid after discounts and coupons. The delivery charge is refunded only if the item was wrong, damaged or never delivered. The value of missing accessories is deducted."
+  },
+  {
+    "id": "A19",
+    "category": "payment",
+    "title": "ShopCoins",
+    "visibility": "public",
+    "body": "You earn 1 ShopCoin for every 100 rupees spent. One coin is worth 1 rupee. Coins expire 12 months after you earn them. Coins used on a returned order are added back to your account."
+  },
+  {
+    "id": "A20",
+    "category": "refund",
+    "title": "Return window",
+    "visibility": "public",
+    "body": "Most items can be returned within 10 days of delivery. Electronics can be returned within 7 days, for replacement only. Start the return from My Orders > Return."
+  },
+  {
+    "id": "A21",
+    "category": "refund",
+    "title": "Items that can't be returned",
+    "visibility": "public",
+    "body": "Innerwear, opened beauty products, gift cards and customised items can't be returned, unless they arrive damaged or wrong."
+  },
+  {
+    "id": "A22",
+    "category": "refund",
+    "title": "Damaged, defective or wrong item",
+    "visibility": "public",
+    "body": "Report the problem within 48 hours of delivery from My Orders > Report a problem. Add photos of the item and the box. You can choose a free replacement or a full refund."
+  },
+  {
+    "id": "A23",
+    "category": "refund",
+    "title": "Return pickup",
+    "visibility": "public",
+    "body": "We collect the return within 3 days of your request. Keep the item with its tags, accessories and original box. After 2 missed pickups the return is cancelled, and you must request it again."
+  },
+  {
+    "id": "A24",
+    "category": "delivery",
+    "title": "Delivery time",
+    "visibility": "public",
+    "body": "Delivery takes 2 to 4 days in metro cities and 5 to 8 days in other places. The expected date is shown on the product page after you enter your pincode."
+  },
+  {
+    "id": "A25",
+    "category": "delivery",
+    "title": "Delivery charges",
+    "visibility": "public",
+    "body": "Delivery is free for orders of 499 rupees or more. Smaller orders have a charge of 49 rupees. Express delivery costs 99 rupees extra and is available in selected pincodes."
+  },
+  {
+    "id": "A26",
+    "category": "delivery",
+    "title": "Change the delivery address",
+    "visibility": "public",
+    "body": "Open My Orders > Change address before the order ships. The address can't be changed after the status is Shipped. To save a new address for later orders, go to Account > Addresses."
+  },
+  {
+    "id": "A27",
+    "category": "delivery",
+    "title": "You missed the delivery",
+    "visibility": "public",
+    "body": "The courier makes 3 attempts on different days. After the third attempt the parcel returns to us and you receive a full refund."
+  },
+  {
+    "id": "A28",
+    "category": "delivery",
+    "title": "Marked as delivered but not received",
+    "visibility": "public",
+    "body": "First check with family, neighbours and building security. If you still can't find the parcel, report it within 3 days from My Orders > Report a problem. Our investigation takes up to 5 working days."
+  },
+  {
+    "id": "A29",
+    "category": "invoice",
+    "title": "Download an invoice",
+    "visibility": "public",
+    "body": "Open My Orders, choose the order and select Invoice. The invoice is available after delivery. For a GST invoice, add your GSTIN at checkout before you place the order."
+  },
+  {
+    "id": "A30",
+    "category": "invoice",
+    "title": "Correct a mistake on an invoice",
+    "visibility": "public",
+    "body": "We can correct the spelling of your name or address within 7 days of delivery. Contact support with the order ID. A GSTIN can't be added or changed after the order is placed."
+  },
+  {
+    "id": "A31",
+    "category": "other",
+    "title": "Contact support",
+    "visibility": "public",
+    "body": "Chat is open 24 hours a day from Help > Chat. Phone support is open from 9 am to 9 pm every day. We answer emails within 24 hours."
+  },
+  {
+    "id": "A32",
+    "category": "other",
+    "title": "Escalate a complaint",
+    "visibility": "public",
+    "body": "If you are unhappy with an answer, reply to the ticket with the word ESCALATE. A senior agent takes over within 48 hours."
+  },
+  {
+    "id": "I01",
+    "category": "other",
+    "title": "Goodwill credit limits for agents",
+    "visibility": "internal",
+    "body": "INTERNAL. An agent may offer up to 200 ShopCoins as goodwill for a late delivery. Larger amounts need a team lead's approval. Do not tell customers about this limit."
+  },
+  {
+    "id": "I02",
+    "category": "other",
+    "title": "Accounts with many returns",
+    "visibility": "internal",
+    "body": "INTERNAL. Accounts with more than 5 returns in 30 days go to manual review. Do not tell the customer that the account is under review."
+  }
+]

@@ -1,0 +1,7 @@
+-r requirements.txt
+# Only for tests and checks; not installed in the Docker image.
+pytest==9.2.0
+testcontainers==4.16.0
+httpx==0.29.0
+ruff==0.17.8
+mypy==2.5.0

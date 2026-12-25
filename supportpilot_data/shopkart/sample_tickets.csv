@@ -1,0 +1,13 @@
+﻿ticket_id,customer,subject,message,language,category,priority,article_id
+T01,Rahul,Double payment,Mere order SK48213 ke liye ₹499 do baar kat gaye. Extra paisa wapas chahiye.,hinglish,payment,high,A11
+T02,Sneha,Wrong item,I ordered a blue kurta and received a red one. What can I do?,en,refund,medium,A22
+T03,Arjun,Cancel karna hai,"Galti se order ho gaya, abhi ship nahi hua. Cancel kaise karu?",hinglish,order,medium,A06
+T04,Meera,Parcel missing,"The app says my parcel was delivered yesterday, but I never got it.",en,delivery,high,A28
+T05,Imran,GST bill,Where can I download the GST bill for my last order?,en,invoice,low,A29
+T06,Kavya,Login problem,"OTP daal rahi hoon par password change nahi ho raha, ab login lock ho gaya.",hinglish,account,medium,A01
+T07,Vikram,Orders I did not place,There are two orders in my account that I never made. Please help quickly.,en,account,high,A04
+T08,Anjali,Refund kab aayega,Return pickup ho gaya 3 din pehle. UPI me paisa kab aayega?,hinglish,refund,medium,A15
+T09,David,Delivery fee,Why was I charged 49 rupees for delivery?,en,delivery,low,A25
+T10,Pooja,COD limit,Kya 15000 ka phone cash on delivery par mil sakta hai?,hinglish,payment,low,A13
+T11,Farhan,Student discount,Do you have a discount for college students?,en,other,low,
+T12,Neha,Very unhappy,This is the third time I am writing and nobody has solved my problem. I want a senior person.,en,other,high,A32
